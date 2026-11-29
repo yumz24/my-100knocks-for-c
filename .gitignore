@@ -1,0 +1,24 @@
+# Compiled objects
+*.o
+*.obj
+
+# Static / shared libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+
+# Build directory
+/build/
+
+# Debug symbols (macOS)
+*.dSYM/
+
+# Core dump
+core
+core.*
