@@ -23,7 +23,7 @@ InstalledDir: /Library/Developer/CommandLineTools/usr/bin
 
 コンパイル済みのファイルは `build/` 以下に配置する。
 
-例: No.01をビルド・実実行す場合
+例1: No.01をビルド・実行する場合
 ```bash
 mkdir -p build/knock01
 
@@ -31,4 +31,13 @@ gcc knock01/main.c -o build/knock01/main
 
 ./build/knock01/main
 
+```
+
+例2: No.60をビルド・実行する場合(Handy Graphicを使用)
+```bash
+mkdir -p build/knock60
+
+hgcc -Wall knock60/main.c -o build/knock60/main 
+
+./build/knock60/main
 ```
