@@ -13,7 +13,7 @@ void update_position(
     {
         if (*position + distance >= max)
         {
-            *position = max - (distance + (*position - max));
+            *position = max - ((*position + distance) - max);
             *plus_direction = false;
         }
         else
@@ -25,7 +25,7 @@ void update_position(
     {
         if (*position - distance <= min)
         {
-            *position = min + (distance - (*position - min));
+            *position = min + (min - (*position - distance));
             *plus_direction = true;
         }
         else
