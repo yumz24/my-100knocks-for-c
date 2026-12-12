@@ -12,7 +12,7 @@ void update_position(
     {
         if (*position + distance >= window_size)
         {
-            *position = window_size - (*position + distance - window_size);
+            *position = window_size - ((*position + distance) - window_size);
             *plus_direction = false;
         } else {
             *position += distance;
